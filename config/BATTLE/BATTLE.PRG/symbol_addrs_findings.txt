@@ -27,3 +27,4 @@ dropCount = 0x800F1DC0;
 flatFill = 0x800F1DC6;
 drops = 0x800F1DD4;
 followCamera = 0x800F4BA0;
+drawScreenTransition = 0x8006D0A4;
