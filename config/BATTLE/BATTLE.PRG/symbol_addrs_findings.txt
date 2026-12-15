@@ -1,10 +1,13 @@
 // Names found by the Vagrant Story port (github.com/SomeoneIsWorking/psx-vagrant-story), splat syntax.
 // Not read by the build: a placeholder named here is still func_/D_ in src until renamed there.
 drawTail = 0x80069D78;
+cameraOrbitInput = 0x8006E158; // func_8006E158: L1/R1 turn the follow camera yaw 0x200 per press at up to 40 a frame, Select toggles distance 0x600/0x900; skipped while battleLoopState is 3, or 2 with cameraMode 4 or 11
+firstPersonLook = 0x8006EC7C; // func_8006EC7C: free look; the d-pad turns yaw/pitch 0x20 a frame, the analog stick (portInfo +3/+4) by (offset past 64)/3; pitch clamped to +-0x380, positive looks up
 battleViewportPublication = 0x800760CC;
 present = 0x8007629C;
 locationTransition = 0x8007C694;
 battleNearClipSetter = 0x8007CCCC;
+cameraRoomPitch = 0x8007CE74; // func_8007CE74: the room script sets the follow camera pitch to -0x300 or -0x80, else -0x180
 battlePublicationCall = 0x8008A288; // label
 battleDynamicOtSubmit = 0x8008A3A0;
 backdrop = 0x8008EC48;

@@ -16,3 +16,9 @@ Other work on this executable and what this repo may take from it; `docs/referen
 | Data Crystal | https://datacrystal.tcrf.net/wiki/Vagrant_Story | wiki | CC BY-SA (wiki) | RAM map subpage covers prototype builds | not checkable: no `SLUS_010.40` addresses | names only | credited by rood-reverse |
 
 Not found (2026-10-13): another decompilation or symbol map for `SLUS_010.40` on GitHub, GitLab, Codeberg or decomp.dev; a `SLUS_010.40` RAM map. Rechecked 2026-11-13: no new decomp or symbol map; closed-source work is not listed.
+
+Camera (2026-12-15): no mod, cheat, patch or recomp option found that turns the field camera with the right stick; rood-boi and
+the recomps list none. Retail already reads a DualShock in analog mode (box: analog control): the left stick walks and
+looks in free look, and a pushed right stick is the R3 press that enters free look, as the NTSC-U controls list
+(https://almarsguides.com/retro/walkthroughs/ps1/games/vagrantstory/misc/controls/) says ("Right Analog Stick - Free
+look"). The port's right-stick camera is RE-26.

@@ -25,6 +25,7 @@ loadingImageHeader = 0x80049150;
 vs_main_titleScreenCount = 0x8004A528; // upstream main.c name
 locationZoneMapIds = 0x8004F0CC;
 cdReadBuffer = 0x80050110;
+vs_main_portInfo = 0x80050190; // upstream pad.h name; PortInfo[2], stride 11: mode (7 = DualShock analog), +3/+4 the stick in padBuf[6..7] (the physical left stick; upstream calls it rStick)
 heapList = 0x800501A8; // upstream main.c name
 unusedHeap = 0x800501B8; // upstream main.c name
 cdQueue = 0x800501E0; // upstream main.c name
@@ -41,6 +42,7 @@ viewportRectWord = 0x8005DFD4;
 vs_main_padBuffer = 0x8005DFF0; // upstream main.c name
 vs_main_drawEnv = 0x8005E0D0; // upstream main.c name
 vs_main_dispEnv = 0x8005E188; // upstream main.c name
+vs_main_buttonsPreviousState = 0x8005E1C0; // upstream pad.h name
 vs_main_saveGameClearData = 0x8005E214; // upstream main.c name
 vs_main_buttonsState = 0x8005E238; // upstream main.c name
 inGame = 0x8005E240; // upstream main.c name

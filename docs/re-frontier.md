@@ -334,3 +334,22 @@ Statuses: `re-verified`, `re-partial`, `in-progress`, `todo`, `skip-by-design`, 
 - where: `game/frame/location_warp.{h,cpp}`
 - gap: save point 1 faults in `vs_battle_processObjectDataQueue` (issue 0052); the warp skips
   `func_800A1108`, `func_8006F4B0` and state flag `0xB7`, which the spell sets before the transition.
+
+### RE-26 — Follow camera, free look and the analog pad (the right-stick camera)
+- status: re-grounded
+- deps: RE-25
+- evidence: Read from rood-reverse and Ghidra on our BATTLE image, checked by running it (2026-12-15). Resident
+  `vs_main_processPadState` reads padBuf[4..7] only while `PadInfoMode(CurID)` is 7 (DualShock analog):
+  `vs_main_portInfo` `0x80050190` +3/+4 hold padBuf[6..7], the physical left stick (upstream calls it rStick); the
+  physical right stick past 96 of centre sets PADj (R3). BATTLE `cameraOrbitInput` `0x8006E158` turns
+  `vs_battle_cameraCurrentSpherical` `0x800F19D0` (yaw, pitch, distance, mode, then turn state `+0x10`, target `+0x14`,
+  speed `+0x18`) by 0x200 per L1/R1 at up to 40 a frame, snapping to the 0x200 grid when the turn ends, and Select
+  toggles distance 0x600/0x900; it ignores input while `battleLoopState` is 3, or 2 with `cameraMode` `0x800F18F0`
+  4 or 11. Free look is `battleLoopState` 7: PADj or Start enters it, `firstPersonLook` `0x8006EC7C` turns yaw and
+  pitch by the d-pad (0x20) and the analog stick ((byte past the [64,192) dead zone)/3), clamps pitch to +-0x380,
+  positive looking up; `checkFirstPersonViewExit` rounds yaw back to the grid. The follow camera's pitch is a room
+  value set by script (`cameraRoomPitch` `0x8007CE74`: -0x300, -0x80, else -0x180) and read every frame by
+  `setCameraPositionFromAngles`.
+- where: `game/camera/stick_camera.{h,cpp}`, `game/camera/camera_facts.h`
+- gap: none for the camera; the event camera (`battleLoopState` 3) stays scripted.
+
