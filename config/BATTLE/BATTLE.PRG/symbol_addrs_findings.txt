@@ -28,3 +28,7 @@ flatFill = 0x800F1DC6;
 drops = 0x800F1DD4;
 followCamera = 0x800F4BA0;
 drawScreenTransition = 0x8006D0A4;
+lineCount = 0x800E45B4; // scan lines since the frame's VSync returned (root counter 1 - vSyncReturnLine)
+aiLineBudget = 0x800F16F4; // 490 lines: func_800D8EF4 and func_800DAED0 pass over an enemy's turn once lineCount is past it
+aiStages = 0x800F16BC; // func_800E511C runs these in order, on a scratchpad stack; 0 ends the list
+aiStates = 0x800F5878; // func_800E78F4_t* by actor id

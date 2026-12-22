@@ -9,6 +9,7 @@ loadProgramBank = 0x800131DC;
 fieldStatusTick = 0x80024BDC;
 dsReadyCallback = 0x8002559C;
 buInit = 0x80026884;
+vSyncReturnLine = 0x80030FE4; // root counter 1 as VSync returns from a wait; the only reader outside VSync is BATTLE 0x800E45B4
 vSyncQueryCounter = 0x80032114;
 dmaCallbackTable = 0x80032128;
 syncCallbackSlot = 0x800321FC;
