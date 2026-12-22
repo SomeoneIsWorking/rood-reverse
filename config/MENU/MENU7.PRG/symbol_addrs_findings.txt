@@ -1,0 +1,9 @@
+// Names found by the Vagrant Story port (github.com/SomeoneIsWorking/psx-vagrant-story), splat syntax.
+// Not read by the build: a placeholder named here is still func_/D_ in src until renamed there.
+loadFileMenu = 0x801081DC; // static, src/MENU/loadFileMenu.h
+showSaveMenu = 0x80107268; // static, src/MENU/showSaveMenu.h
+loadFileMenu_state = 0x8010AB00; // its static state byte
+showSaveMenu_state = 0x8010AAEB; // its static state byte
+textTable = 0x8010ADF8; // static, src/MENU/memcard.h
+fileMenuElements = 0x8010AE50; // static, src/MENU/memcard.h
+memoryCardMessage = 0x8010B0A4; // static, src/MENU/memcard.h
