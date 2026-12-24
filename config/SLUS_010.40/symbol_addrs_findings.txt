@@ -59,3 +59,4 @@ vs_main_spawnPoint = 0x80061068; // upstream main.c name
 vs_main_gametime = 0x80061074; // upstream main.c name
 vs_main_stateFlags = 0x80061598; // upstream main.c name
 vs_main_inventoryIndices = 0x800619D8; // upstream main.c name
+vs_main_setMonoSound = 0x800468BC; // upstream main.c name

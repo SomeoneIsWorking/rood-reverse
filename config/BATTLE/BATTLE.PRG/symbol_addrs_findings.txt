@@ -32,3 +32,6 @@ lineCount = 0x800E45B4; // scan lines since the frame's VSync returned (root cou
 aiLineBudget = 0x800F16F4; // 490 lines: func_800D8EF4 and func_800DAED0 pass over an enemy's turn once lineCount is past it
 aiStages = 0x800F16BC; // func_800E511C runs these in order, on a scratchpad stack; 0 ends the list
 aiStates = 0x800F5878; // func_800E78F4_t* by actor id
+commandList = 0x800C930C; // the pause menu's first list (func_800C930C): 0 stays, a row + 1 when chosen, -1 closes
+commandListCursor = 0x800F4CC0; // below zero while the rows slide in, else the cursor's animation step
+vs_battle_playMenuSelectSfx = 0x800C02F0; // upstream name

@@ -20,3 +20,7 @@ showSaveMenu = 0x8006E00C; // static, src/MENU/showSaveMenu.h
 loadFileMenu_state = 0x800DC8E0; // its static state byte
 showSaveMenu_state = 0x800DC923; // its static state byte
 fileMenuElements = 0x800DEB18; // static, src/MENU/memcard.h
+initMenu = 0x8006FEC4; // static, upstream 22C.c name
+menuVibrationSettings = 0x80070A88; // static, upstream 22C.c name
+menuSoundSettings = 0x80070E64; // static, upstream 22C.c name
+buttonsLastPressed = 0x800DEA88; // static of vs_title_exec: 1000 fields past it the title leaves for the demo
